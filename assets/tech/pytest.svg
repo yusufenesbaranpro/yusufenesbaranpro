@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="pytest">
+<title>pytest</title>
+<defs>
+<linearGradient id="bg-t" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3A2C5F"/><stop offset="1" stop-color="#1D1733"/></linearGradient>
+<linearGradient id="ed-t" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF9A7B"/><stop offset="1" stop-color="#C06BD6"/></linearGradient>
+<linearGradient id="sh-t"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cl-t"><rect x="5" y="5" width="102" height="102" rx="22"/></clipPath>
+</defs>
+<style>.f{animation:f 3.6s ease-in-out -1.75s infinite}.s{animation:s 7s ease-in-out 1.75s infinite}@keyframes f{50%{transform:translateY(-4px)}}@keyframes s{0%,55%{transform:translateX(0)}85%,100%{transform:translateX(230px)}}@media (prefers-reduced-motion:reduce){.f,.s{animation:none}}</style>
+<rect x="5" y="5" width="102" height="102" rx="22" fill="url(#bg-t)"/>
+<g class="f"><svg x="33" y="18" width="46" height="46" viewBox="26 26 76 76"><path d="M31.512 30.398h61.304a3.006 3.006 0 010 6.012H31.512a3.007 3.007 0 01-3.004-3.004 3.008 3.008 0 013.004-3.008zm0 0" fill="#696969"/><path d="M32.047 24.32H44.37v2.844H32.047zm0 0" fill="#009fe3"/><path d="M48.168 24.32h12.324v2.844H48.168zm0 0" fill="#c7d302"/><path d="M64.07 24.32h12.328v2.844H64.07zm0 0" fill="#f07e16"/><path d="M79.91 24.32h12.324v2.844H79.91zm0 15.22h12.324v20.835H79.91zm0 0" fill="#df2815"/><path d="M64.07 39.54h12.352v33.847H64.07zm0 0" fill="#f07e16"/><path d="M48.168 39.54h12.324v50.698H48.168zm0 0" fill="#c7d302"/><path d="M32.047 39.54H44.37v61.792H32.047zm0 0" fill="#009fe3"/></svg></g>
+<g clip-path="url(#cl-t)"><rect class="s" x="-70" y="-10" width="46" height="132" fill="url(#sh-t)" transform-origin="0 0"/></g>
+<rect x="5" y="5" width="102" height="102" rx="22" fill="none" stroke="url(#ed-t)" stroke-width="2"/>
+<text x="56" y="90" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#F6EEFF">pytest</text>
+</svg>

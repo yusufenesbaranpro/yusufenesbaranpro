@@ -18,10 +18,9 @@
 
 ## About me
 
-- 🔭 Building **DocuMind**, my graduation project: hybrid search and source-cited answers over Turkish technical documents
-- 🌱 Learning Spring Boot and application development with Java
-- 💼 Looking for an internship or a part-time backend role
-- 🎬 Away from the keyboard: cinema and long walks in nature
+<p align="center">
+  <img src="assets/terminal-about.svg" width="640" alt="Building DocuMind, my graduation project: hybrid search and source-cited answers over Turkish technical documents. Learning Spring Boot and application development with Java. Looking for an internship or a part-time backend role. Away from the keyboard: cinema and long walks in nature.">
+</p>
 
 ## Projects
 
@@ -34,25 +33,29 @@
 
 ## Tech
 
-**Main**
+<h3 align="center">What I build with</h3>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p align="center">
+  <img src="assets/tech/python.svg" width="88" alt="Python">
+  <img src="assets/tech/java.svg" width="88" alt="Java">
+  <img src="assets/tech/sql.svg" width="88" alt="SQL">
+  <img src="assets/tech/fastapi.svg" width="88" alt="FastAPI">
+  <img src="assets/tech/qdrant.svg" width="88" alt="Qdrant">
+  <img src="assets/tech/pytest.svg" width="88" alt="pytest">
+  <img src="assets/tech/git.svg" width="88" alt="Git">
+  <img src="assets/tech/github-actions.svg" width="88" alt="GitHub Actions">
+</p>
 
-**Also working with**
+<h3 align="center">Also working with</h3>
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<p align="center">
+  <img src="assets/tech/spring-boot.svg" width="88" alt="Spring Boot">
+  <img src="assets/tech/typescript.svg" width="88" alt="TypeScript">
+  <img src="assets/tech/javascript.svg" width="88" alt="JavaScript">
+  <img src="assets/tech/postgresql.svg" width="88" alt="PostgreSQL">
+  <img src="assets/tech/sql-server.svg" width="88" alt="SQL Server">
+  <img src="assets/tech/linux.svg" width="88" alt="Linux">
+</p>
 
 ## ⭐ My starred library
 
