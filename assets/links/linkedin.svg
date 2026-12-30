@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="46" viewBox="0 0 136 46" role="img" aria-label="LinkedIn">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3A2C5F"/><stop offset="1" stop-color="#1D1733"/></linearGradient><linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF9A7B"/><stop offset="1" stop-color="#C06BD6"/></linearGradient><linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="2" y="2" width="132" height="42" rx="21"/></clipPath></defs>
+<style>.s{animation:s 6s ease-in-out 0.4s infinite}@keyframes s{0%,55%{transform:translateX(0)}85%,100%{transform:translateX(226px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="2" y="2" width="132" height="42" rx="21" fill="url(#b)"/>
+<g clip-path="url(#c)"><rect class="s" x="-50" y="0" width="40" height="46" fill="url(#s)"/></g>
+<rect x="2" y="2" width="132" height="42" rx="21" fill="none" stroke="url(#e)" stroke-width="2"/>
+<svg x="17" y="13" width="20" height="20" viewBox="0 0 128 128"><g fill="#5FB0F5"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></g></svg>
+<text x="46" y="28.5" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#F6EEFF">LinkedIn</text>
+</svg>

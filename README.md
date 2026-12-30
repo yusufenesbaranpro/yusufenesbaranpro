@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Illustration of a sailing airship above pink and purple clouds">
+  <img src="assets/hero-search.svg" width="100%" alt="Yusuf Enes Baran, next to an illustration of a search query linking to its nearest points">
 </p>
-
-<h1 align="center">Yusuf Enes Baran</h1>
 
 <p align="center">
   <b>Backend developer working on AI-powered search</b><br>
@@ -10,10 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.yusufenesbaran.com"><img src="https://img.shields.io/badge/Website-5B4B8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/yusufenesbaran"><img src="https://img.shields.io/badge/LinkedIn-5B4B8A?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://letterboxd.com/Yusuf_Enes/"><img src="https://img.shields.io/badge/Letterboxd-5B4B8A?style=for-the-badge&logo=letterboxd&logoColor=white" alt="Letterboxd"></a>
-  <a href="https://github.com/yusufenesbaranpro?tab=stars"><img src="https://img.shields.io/badge/Starred_repos-E0706F?style=for-the-badge&logo=github&logoColor=white" alt="Starred repos"></a>
+  <a href="https://www.yusufenesbaran.com"><img src="assets/links/website.svg" height="42" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/yusufenesbaran"><img src="assets/links/linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="https://github.com/yusufenesbaranpro?tab=stars"><img src="assets/links/stars.svg" height="42" alt="Starred repos"></a>
 </p>
 
 ## About me

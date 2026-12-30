@@ -1,4 +1,4 @@
-Most tool icons in this folder come from Devicon (https://github.com/devicons/devicon), some recoloured.
+Most tool icons in this folder, and the LinkedIn icon in ../links, come from Devicon (https://github.com/devicons/devicon), some recoloured.
 The Qdrant and Linux icons come from Simple Icons (CC0). Logos belong to their owners.
 
 The MIT License (MIT)
